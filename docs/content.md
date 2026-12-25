@@ -7,7 +7,7 @@
 
 ## Hero
 
-- **Badge:** Open to remote — US hours ✍️
+- **Status line (under tagline):** pulsing presence dot + "Open to remote — US hours overlap" in uppercase monospace microtype. ✍️ (2026-12-25: moved from filled pill above the name to identity-first placement; echoed as a static presence dot on the header monogram so the signal follows the scroll.)
 - **Name:** Ricardo Salgado
 - **Tagline:** Senior Software Engineer — Python · Node.js · React · Cloud · Agentic AI tooling ✍️
 - **Value prop:** 13+ years building production systems — from a national tax authority's platforms to open-source tools I build in the open. I ship, and I build with AI agents the way seniors once reached for a good CLI. ✍️ (2026-12-24: removed "used by developers worldwide" — no evidence anyone uses them; "build in the open" is a practice claim, not a usage claim)
