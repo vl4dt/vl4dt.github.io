@@ -21,6 +21,8 @@ I'm a software engineer with 13+ years of experience — from product companies 
 
 Since 2022 I've worked independently: shipping open-source tools (godot-skills, a Godot skill package for AI coding agents; mudhole, an open-source latency blame engine) and exploring product ideas. I work with agentic AI tooling daily — not as a buzzword, as a force multiplier — and I'm looking for my next remote team.
 
+Currently: keeping godot-skills sharp, exploring RookNews as a product, and learning Verse for UEFN. ✍️ (2026-12-25: personality pass — correct the "Currently" line to match what you're actually doing this week.)
+
 ## Featured work (6 cards)
 
 ### 1. godot-skills ✅

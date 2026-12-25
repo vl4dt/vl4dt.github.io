@@ -188,8 +188,25 @@ a:focus-visible, .btn:focus-visible {
   border-bottom: 2px solid var(--border);
 }
 
+/* small brand dash before section titles */
+.section h2::before {
+  content: "";
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  background: var(--accent);
+  border-radius: 3px;
+  margin-right: 0.5em;
+}
+
 /* comfortable line length for prose (~70 characters) */
 .section > p { max-width: 72ch; }
+
+.currently {
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--muted);
+}
 
 /* Alternate background for work section */
 #work {
@@ -213,6 +230,7 @@ a:focus-visible, .btn:focus-visible {
 .card {
   background: var(--card);
   border: 1px solid var(--border);
+  border-top: 3px solid var(--card-accent, var(--accent));
   border-radius: var(--radius);
   padding: 1.3rem 1.4rem;
   display: flex;
@@ -220,6 +238,14 @@ a:focus-visible, .btn:focus-visible {
   box-shadow: 0 1px 3px rgba(27, 31, 36, 0.05);
   transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
+
+/* a little color per project — muted, still professional */
+.cards .card:nth-child(1) { --card-accent: #2563eb; }
+.cards .card:nth-child(2) { --card-accent: #0d9488; }
+.cards .card:nth-child(3) { --card-accent: #d97706; }
+.cards .card:nth-child(4) { --card-accent: #7c3aed; }
+.cards .card:nth-child(5) { --card-accent: #e11d48; }
+.cards .card:nth-child(6) { --card-accent: #475569; }
 
 .card:hover {
   box-shadow: 0 6px 20px rgba(27, 31, 36, 0.09);
