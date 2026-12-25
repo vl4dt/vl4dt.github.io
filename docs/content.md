@@ -10,7 +10,7 @@
 - **Badge:** Open to remote — US hours ✍️
 - **Name:** Ricardo Salgado
 - **Tagline:** Senior Software Engineer — Python · Node.js · React · Cloud · Agentic AI tooling ✍️
-- **Value prop:** 13+ years building production systems — from a national tax authority's platforms to open-source AI tooling used by developers worldwide. I ship, and I build with AI agents the way seniors once reached for a good CLI. ✍️
+- **Value prop:** 13+ years building production systems — from a national tax authority's platforms to open-source tools I build in the open. I ship, and I build with AI agents the way seniors once reached for a good CLI. ✍️ (2026-12-24: removed "used by developers worldwide" — no evidence anyone uses them; "build in the open" is a practice claim, not a usage claim)
 - **CTAs:** View my work → #work · Get in touch → #contact
 
 ## About ✍️

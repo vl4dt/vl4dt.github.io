@@ -66,12 +66,13 @@ personal-site/
 
 | # | Task | Phase | Status |
 |---|------|-------|--------|
-| 1 | Lock open decisions | 0 | ⬜ |
-| 2 | Repo + git init | 0 | ⬜ |
-| 3 | Content gathering doc | 1 | ⬜ |
-| 4 | Clean CV (EN) | 1 | ⬜ |
-| 5 | Scaffold files | 2 | ⬜ |
-| 6 | Fill content + metadata | 3 | ⬜ |
+| 1 | Lock open decisions | 0 | ✅ 2026-12-24 (vl4dt.github.io, no domain, 6 projects w/ BoutyHunter, light-only, timeline+CV, GoatCounter) |
+| 2 | Repo + git init | 0 | ✅ repo created, pushed |
+| 3 | Content gathering doc | 1 | ✅ docs/content.md (✍️ drafts await your corrections) |
+| 4 | Clean CV (EN) | 1 | ⬜ stopgap = copy of Profile.pdf at assets/cv.pdf |
+| 5 | Scaffold files | 2 | ✅ index.html + css + js + assets + docs |
+| 6 | Fill content + metadata | 3 | ✅ (OG image, JSON-LD, meta done) |
 | 7 | Polish + Lighthouse | 4 | ⬜ |
-| 8 | Deploy Pages | 5 | ⬜ |
+| 8 | Deploy Pages | 5 | ✅ LIVE at https://vl4dt.github.io/ (2026-12-24) |
 | 9 | Cross-link (GitHub/LinkedIn) | 5 | ⬜ |
+| 10 | GoatCounter signup → replace YOUR-CODE in index.html | 5 | ⬜ blocked on your signup |
