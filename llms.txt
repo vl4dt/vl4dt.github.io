@@ -4,7 +4,7 @@
 
 ## Summary
 
-Ricardo Alfredo Salgado Bárcenas is a software engineer with 13+ years of experience spanning product companies (BairesDev — Technical Lead; Laureate International Universities — Senior Developer), a national tax authority (Dirección Ejecutiva de Ingresos, Honduras — Senior IT Consultant), and independent open-source work since 2022. He is also a Certified Public Accountant, which informs his work in tax, fintech, and government software.
+Ricardo Alfredo Salgado Bárcenas is a software engineer with 13+ years of experience spanning product companies (BairesDev — Technical Lead; Laureate International Universities — Senior Developer), a national tax authority (Dirección Ejecutiva de Ingresos, Honduras — Senior IT Consultant), and independent open-source work since 2022. He is also a Certified Public Accountant, which informs his work in tax, fintech, and government software. He hand-writes Python, JavaScript/TypeScript, and SQL; he ships Go and Rust projects (mudhole, Vulture) with agentic coding tools and reviews the output confidently.
 
 ## Open-source projects
 

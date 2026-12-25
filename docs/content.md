@@ -55,11 +55,15 @@ Tags: Python · Bug bounty · Recon — [GitHub](https://github.com/vl4dt/BoutyH
 
 ## Skills
 
-- **Languages:** Python, JavaScript / TypeScript, Go, Rust, SQL, C / C++
+- **Hands-on:** Python, JavaScript / TypeScript, SQL
+- **Shipped with agentic tooling:** Go, Rust — real projects (mudhole, Vulture); read/review/iterate confidently
+- **Prior / familiar:** C / C++, Lua
 - **Frameworks:** React, Django, Flask, Node.js, Ruby on Rails, Tauri
 - **Cloud & infra:** GCP, AWS, Azure, Kubernetes, Docker, Firebase
 - **Databases:** PostgreSQL, Oracle (PL/SQL), MySQL, SQL Server, MongoDB
 - **Domains:** Tax / fintech / govtech · API security (OWASP API Top 10, PCI) · CPA background
+
+*(2026-12-25: languages tiered after Ricardo clarified Go/Rust were built with agentic coding tools — keep + clarify beat removal; resume lists only Python/JS as hands-on, so the site must agree with it.)*
 
 ## Experience (condensed timeline) ✍️ — confirm the one-line blurbs
 
