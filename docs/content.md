@@ -15,7 +15,9 @@
 
 ## About ✍️
 
-I'm a software engineer from Santa Rosa de Copán, Honduras, with 13+ years of experience — Technical Lead at BairesDev, Senior Developer at Laureate International Universities, and IT consultant at Honduras's tax authority (DEI), where I built systems handling national-scale tax data. I'm also a Certified Public Accountant, which taught me that software in tax, finance, and government has to be right, not just fast.
+I'm a software engineer with 13+ years of experience — from product companies to a national tax authority, and now my own open-source work. I'm also a Certified Public Accountant, which taught me that software in tax, finance, and government has to be right, not just fast.
+
+*(2026-12-24: trimmed — city moved out of About (lives in Contact), company names live in the Experience timeline below; About sells the through-line, not the résumé list.)*
 
 Since 2022 I've worked independently: shipping open-source tools (godot-skills, a Godot skill package for AI coding agents; mudhole, an open-source latency blame engine) and exploring product ideas. I work with agentic AI tooling daily — not as a buzzword, as a force multiplier — and I'm looking for my next remote team.
 
