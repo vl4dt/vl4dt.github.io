@@ -228,6 +228,10 @@ a:focus-visible, .btn:focus-visible {
   margin: 0 0 0.9rem;
   font-size: 0.93rem;
   color: var(--muted);
+}
+
+/* grow the description so tags sit at the card bottom — but NOT the tag row itself */
+.card p:not(.tags) {
   flex-grow: 1;
 }
 

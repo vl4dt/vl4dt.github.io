@@ -1,0 +1,39 @@
+# Ricardo Salgado
+
+> Senior Software Engineer, 13+ years. Python, Node.js, React, cloud (GCP/AWS/Azure, Kubernetes), agentic AI tooling. Based in Santa Rosa de Copán, Honduras (UTC-6). Open to remote roles, US hours overlap.
+
+## Summary
+
+Ricardo Alfredo Salgado Bárcenas is a software engineer with 13+ years of experience spanning product companies (BairesDev — Technical Lead; Laureate International Universities — Senior Developer), a national tax authority (Dirección Ejecutiva de Ingresos, Honduras — Senior IT Consultant), and independent open-source work since 2022. He is also a Certified Public Accountant, which informs his work in tax, fintech, and government software.
+
+## Open-source projects
+
+- [godot-skills](https://github.com/vl4dt/godot-skills) — Godot 4.x skill package for AI coding agents (TypeScript, 53 stars). Gives coding agents verified, current Godot knowledge instead of stale training data.
+- [mudhole](https://github.com/vl4dt/mudhole) — open-source latency blame engine (Go, Apache-2.0). Attributes network lag to PC/LAN/router/ISP/far-end with evidence.
+- [ClearCage](https://github.com/vl4dt/ClearCage) — containerized threat analysis platform (Python, Docker). Self-hostable sandbox with a transparent, real-time verdict.
+- [RookNews](https://github.com/vl4dt/RookNews) — offline-first, on-device AI news curator (Kotlin, Android & iOS). All AI runs locally via llama.cpp; no account, no telemetry.
+- [Vulture](https://github.com/vl4dt/Vulture) — cross-platform disk analysis and intelligent cleanup (Rust core + Tauri GUI), quarantine-and-undo instead of irreversible deletes.
+- [BoutyHunter](https://github.com/vl4dt/BoutyHunter) — bug-bounty opportunity scoring (Python). Scores programs by competition, triage speed, and payout, with LLM verification of stated focus areas.
+
+## Experience
+
+- 2022–present: Independent software engineer — open-source agentic-AI tooling and product experiments
+- 2019–2022: BairesDev — Technical Lead (Tegucigalpa)
+- 2018–2019: Kambda — Software Developer
+- 2016–2018: Laureate International Universities — Senior Developer (Profile API, OneFaculty, Search API)
+- 2014–2016: Laureate — Core Developer (Slingshot/Bob Services, OneCampus)
+- 2012–2014: Dirección Ejecutiva de Ingresos (Honduras tax authority) — Senior IT Consultant (Taxpayer Profile System, Electronic Billing)
+- 2011–2012: Dirección Ejecutiva de Ingresos — Junior IT Consultant
+
+## Education & certifications
+
+- Universidad Católica de Honduras — Computer Science (2008–2014)
+- Certified Public Accountant, Instituto Álvaro Contreras (1987–1992)
+- API Security series: OWASP API Security Top 10, API Authentication, Securing API Servers, API Security for PCI Compliance
+
+## Contact
+
+- Email: vl4dt@outlook.com
+- LinkedIn: https://www.linkedin.com/in/ricardo-a-salgado
+- GitHub: https://github.com/vl4dt
+- Website: https://vl4dt.github.io
