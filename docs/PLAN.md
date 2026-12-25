@@ -75,4 +75,4 @@ personal-site/
 | 7 | Polish + Lighthouse | 4 | ⬜ |
 | 8 | Deploy Pages | 5 | ✅ LIVE at https://vl4dt.github.io/ (2026-12-24) |
 | 9 | Cross-link (GitHub/LinkedIn) | 5 | ⬜ |
-| 10 | GoatCounter signup → replace YOUR-CODE in index.html | 5 | ⬜ blocked on your signup |
+| 10 | GoatCounter signup → replace YOUR-CODE in index.html | 5 | ✅ 2026-12-25 (account: vl4dt.goatcounter.com, wired into index.html; email verification pending in user's inbox) |
