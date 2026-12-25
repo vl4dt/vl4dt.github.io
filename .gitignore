@@ -1,0 +1,12 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local preview server stuff
+.node/
+.dev/
+
+# Built artifacts (none in v1 — no build step)
+dist/
